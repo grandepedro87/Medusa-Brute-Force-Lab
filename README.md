@@ -31,9 +31,7 @@ The main objective is to understand how brute-force attacks work, identify weak 
 
 ## Project Structure
 
-- `docs/` — Technical documentation and audit reports.
 - `wordlists/` — Controlled test wordlists with fictional credentials.
-- `scripts/` — Supporting laboratory scripts.
 - `images/` — Screenshots and visual evidence.
 
 ## Testing Scenarios
